@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  experimental: {
+    agentUpgrade: "security",
+  },
   images: {
     // The site ships a handful of pre-sized images; there is nothing for the
     // optimizer to do.

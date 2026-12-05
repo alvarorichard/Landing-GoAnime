@@ -43,7 +43,7 @@ export function SiteFooter() {
     {
       title: t("footer.community"),
       items: [
-        { href: links.discord, label: "Discord", external: true },
+        { href: links.matrix, label: "Matrix", external: true },
         { href: links.mobile, label: "GoAnime Mobile", external: true },
         { href: links.devGuide, label: t("footer.devguide"), external: true },
       ],

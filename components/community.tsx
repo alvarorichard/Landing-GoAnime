@@ -1,9 +1,9 @@
 "use client"
 
 import type React from "react"
-import { ArrowUpRight, MessageCircle, Smartphone, Star } from "lucide-react"
+import { ArrowUpRight, Smartphone, Star } from "lucide-react"
 import { Contributors } from "@/components/contributors"
-import { GitHubIcon } from "@/components/icons"
+import { GitHubIcon, MatrixIcon } from "@/components/icons"
 import { Reveal, Stagger } from "@/components/motion"
 import { SectionHeading } from "@/components/section-heading"
 import { useLanguage } from "@/contexts/language-context"
@@ -26,11 +26,11 @@ export function Community() {
       href: links.github,
     },
     {
-      icon: <MessageCircle className="h-7 w-7" aria-hidden="true" />,
-      title: t("community.discord.title"),
-      body: t("community.discord.body"),
-      cta: t("community.discord.cta"),
-      href: links.discord,
+      icon: <MatrixIcon className="h-7 w-7" />,
+      title: t("community.matrix.title"),
+      body: t("community.matrix.body"),
+      cta: t("community.matrix.cta"),
+      href: links.matrix,
     },
     {
       icon: <Smartphone className="h-7 w-7" aria-hidden="true" />,

@@ -123,8 +123,6 @@ const pt = {
   "stats.label": "O GoAnime em números",
   "stats.downloads": "downloads no GitHub",
   "stats.contributors": "contribuidores",
-  "stats.discord": "pessoas no Discord",
-  "stats.online": "online agora",
 
   "demo.title": "Veja funcionando",
   "demo.subtitle": "Uma sessão real: a busca, a lista de resultados com detalhes e o episódio tocando no mpv.",
@@ -197,7 +195,7 @@ const pt = {
     "Em `~/.local/goanime/downloads/anime`, com uma pasta para cada anime e nomes no padrão do Plex, como `Anime - S01E01.mp4`. O `~` é a sua pasta de usuário, também no Windows. Filmes vão para `~/.local/goanime/downloads/movies`. Para usar outra pasta, passe `-o` seguido do caminho.",
   "faq.sources.q": "Uma fonte parou de funcionar. E agora?",
   "faq.sources.a":
-    "Por padrão o GoAnime pesquisa em todas as fontes ao mesmo tempo e passa para outra quando uma falha. Os sites mudam com frequência, e os consertos chegam nas novas versões: atualize com `goanime --update` (no Arch, `yay -S goanime`). Se o problema continuar, avise no Discord ou abra uma issue no GitHub.",
+    "Por padrão o GoAnime pesquisa em todas as fontes ao mesmo tempo e passa para outra quando uma falha. Os sites mudam com frequência, e os consertos chegam nas novas versões: atualize com `goanime --update` (no Arch, `yay -S goanime`). Se o problema continuar, avise no Matrix ou abra uma issue no GitHub.",
   "faq.sources.link": "Abrir uma issue",
   "faq.mobile.q": "Funciona no celular?",
   "faq.mobile.a": "O GoAnime roda em Linux, macOS e Windows. Para Android, existe o GoAnime Mobile, um app separado.",
@@ -206,7 +204,7 @@ const pt = {
   "faq.uninstall.a":
     "No Windows, desinstale o GoAnime em Configurações > Aplicativos; o desinstalador também o tira do PATH. No macOS e no Linux, apague o binário com `sudo rm /usr/local/bin/goanime` (no Arch, `yay -R goanime`). Seus downloads e o histórico ficam em `~/.local/goanime` (o histórico do Windows, em `%LOCALAPPDATA%\\GoAnime`) e não são apagados; remova essas pastas se quiser.",
   "faq.more": "Não achou sua resposta?",
-  "faq.more.link": "Pergunte no Discord",
+  "faq.more.link": "Pergunte no Matrix",
 
   "community.title": "Participe",
   "community.subtitle":
@@ -215,9 +213,9 @@ const pt = {
   "community.github.body":
     "Os sites mudam e as fontes quebram: consertar uma delas é a contribuição mais útil. O guia de desenvolvimento explica como começar.",
   "community.github.cta": "Abrir o repositório",
-  "community.discord.title": "Discord",
-  "community.discord.body": "Tire dúvidas, mande sugestões e acompanhe as novas versões.",
-  "community.discord.cta": "Entrar no servidor",
+  "community.matrix.title": "Matrix",
+  "community.matrix.body": "O lugar recomendado para tirar dúvidas, mandar sugestões e acompanhar as novas versões.",
+  "community.matrix.cta": "Entrar na comunidade",
   "community.mobile.title": "GoAnime Mobile",
   "community.mobile.body": "A versão do GoAnime para Android.",
   "community.mobile.cta": "Ver o projeto",
@@ -323,8 +321,6 @@ const en: Dictionary = {
   "stats.label": "GoAnime in numbers",
   "stats.downloads": "downloads on GitHub",
   "stats.contributors": "contributors",
-  "stats.discord": "people on Discord",
-  "stats.online": "online now",
 
   "demo.title": "See it in action",
   "demo.subtitle": "A real session: the search, the result list with details, and the episode playing in mpv.",
@@ -396,7 +392,7 @@ const en: Dictionary = {
     "To `~/.local/goanime/downloads/anime`, with a folder for each anime and Plex-style names such as `Anime - S01E01.mp4`. The `~` is your user folder, on Windows too. Movies go to `~/.local/goanime/downloads/movies`. To use another folder, pass `-o` followed by the path.",
   "faq.sources.q": "A source stopped working. What now?",
   "faq.sources.a":
-    "By default GoAnime searches every source at once and falls back to another when one fails. Sites change often, and fixes ship in new releases: update with `goanime --update` (on Arch, `yay -S goanime`). If the problem persists, tell us on Discord or open an issue on GitHub.",
+    "By default GoAnime searches every source at once and falls back to another when one fails. Sites change often, and fixes ship in new releases: update with `goanime --update` (on Arch, `yay -S goanime`). If the problem persists, tell us on Matrix or open an issue on GitHub.",
   "faq.sources.link": "Open an issue",
   "faq.mobile.q": "Does it work on phones?",
   "faq.mobile.a": "GoAnime runs on Linux, macOS and Windows. For Android, there is GoAnime Mobile, a separate app.",
@@ -405,7 +401,7 @@ const en: Dictionary = {
   "faq.uninstall.a":
     "On Windows, uninstall GoAnime from Settings > Apps; the uninstaller also takes it off the PATH. On macOS and Linux, delete the binary with `sudo rm /usr/local/bin/goanime` (on Arch, `yay -R goanime`). Your downloads and history stay in `~/.local/goanime` (Windows keeps the history in `%LOCALAPPDATA%\\GoAnime`) and are not deleted; remove those folders if you want.",
   "faq.more": "Didn't find your answer?",
-  "faq.more.link": "Ask on Discord",
+  "faq.more.link": "Ask on Matrix",
 
   "community.title": "Get involved",
   "community.subtitle":
@@ -414,9 +410,9 @@ const en: Dictionary = {
   "community.github.body":
     "Sites change and sources break: fixing one is the most useful contribution. The development guide explains how to start.",
   "community.github.cta": "Open the repository",
-  "community.discord.title": "Discord",
-  "community.discord.body": "Ask questions, send suggestions, and follow new releases.",
-  "community.discord.cta": "Join the server",
+  "community.matrix.title": "Matrix",
+  "community.matrix.body": "The recommended place for questions, feedback, and release announcements.",
+  "community.matrix.cta": "Join the community",
   "community.mobile.title": "GoAnime Mobile",
   "community.mobile.body": "The Android version of GoAnime.",
   "community.mobile.cta": "See the project",
@@ -518,8 +514,6 @@ const es: Dictionary = {
   "stats.label": "GoAnime en números",
   "stats.downloads": "descargas en GitHub",
   "stats.contributors": "colaboradores",
-  "stats.discord": "personas en Discord",
-  "stats.online": "en línea ahora",
 
   "demo.title": "Míralo en acción",
   "demo.subtitle":
@@ -593,7 +587,7 @@ const es: Dictionary = {
     "En `~/.local/goanime/downloads/anime`, con una carpeta para cada anime y nombres al estilo de Plex, como `Anime - S01E01.mp4`. El `~` es tu carpeta de usuario, también en Windows. Las películas van a `~/.local/goanime/downloads/movies`. Para usar otra carpeta, pasa `-o` seguido de la ruta.",
   "faq.sources.q": "Una fuente dejó de funcionar. ¿Y ahora?",
   "faq.sources.a":
-    "Por defecto GoAnime busca en todas las fuentes a la vez y pasa a otra cuando una falla. Los sitios cambian a menudo y los arreglos llegan en las nuevas versiones: actualiza con `goanime --update` (en Arch, `yay -S goanime`). Si el problema sigue, avísanos en Discord o abre un issue en GitHub.",
+    "Por defecto GoAnime busca en todas las fuentes a la vez y pasa a otra cuando una falla. Los sitios cambian a menudo y los arreglos llegan en las nuevas versiones: actualiza con `goanime --update` (en Arch, `yay -S goanime`). Si el problema sigue, avísanos en Matrix o abre un issue en GitHub.",
   "faq.sources.link": "Abrir un issue",
   "faq.mobile.q": "¿Funciona en el móvil?",
   "faq.mobile.a": "GoAnime funciona en Linux, macOS y Windows. Para Android existe GoAnime Mobile, una app aparte.",
@@ -602,7 +596,7 @@ const es: Dictionary = {
   "faq.uninstall.a":
     "En Windows, desinstala GoAnime desde Configuración > Aplicaciones; el desinstalador también lo quita del PATH. En macOS y Linux, borra el binario con `sudo rm /usr/local/bin/goanime` (en Arch, `yay -R goanime`). Tus descargas y el historial quedan en `~/.local/goanime` (en Windows, el historial está en `%LOCALAPPDATA%\\GoAnime`) y no se borran; elimina esas carpetas si quieres.",
   "faq.more": "¿No encontraste tu respuesta?",
-  "faq.more.link": "Pregunta en Discord",
+  "faq.more.link": "Pregunta en Matrix",
 
   "community.title": "Participa",
   "community.subtitle":
@@ -611,9 +605,9 @@ const es: Dictionary = {
   "community.github.body":
     "Los sitios cambian y las fuentes se rompen: arreglar una es la contribución más útil. La guía de desarrollo explica cómo empezar.",
   "community.github.cta": "Abrir el repositorio",
-  "community.discord.title": "Discord",
-  "community.discord.body": "Haz preguntas, envía sugerencias y sigue las nuevas versiones.",
-  "community.discord.cta": "Unirse al servidor",
+  "community.matrix.title": "Matrix",
+  "community.matrix.body": "El lugar recomendado para hacer preguntas, enviar sugerencias y seguir las nuevas versiones.",
+  "community.matrix.cta": "Unirse a la comunidad",
   "community.mobile.title": "GoAnime Mobile",
   "community.mobile.body": "La versión de GoAnime para Android.",
   "community.mobile.cta": "Ver el proyecto",

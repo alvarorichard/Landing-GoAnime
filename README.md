@@ -30,10 +30,10 @@ pnpm build
 
 ## Live numbers
 
-The star count, downloads, contributors, latest release and Discord members
-are fetched on the server (`lib/project.ts`) and cached, GitHub for an hour
-and Discord for ten minutes, so the pages are static and regenerate every
-ten minutes. Anything that cannot be fetched is left out of the page.
+The star count, downloads, contributors and latest release are fetched on the
+server (`lib/project.ts`) and cached for ten minutes, so the pages are static
+and regenerate every ten minutes. Anything that cannot be fetched is left out
+of the page.
 
 Without a token the GitHub API allows 60 requests an hour per IP, which hosts
 that share outgoing IPs can run out of. Set `GITHUB_TOKEN` in the hosting

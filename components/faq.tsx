@@ -34,7 +34,7 @@ function withCode(text: string) {
 
 // Questions as native <details>, so the answers are in the HTML and open
 // without JavaScript. Each has an id (#faq-windows and so on) that opens it,
-// for linking an answer from Discord or an issue.
+// for linking an answer from Matrix or an issue.
 export function Faq() {
   const { t } = useLanguage()
 
@@ -65,7 +65,7 @@ export function Faq() {
           <Reveal as="p" className="hidden text-[15px] text-muted-foreground lg:block">
             {t("faq.more")}{" "}
             <a
-              href={links.discord}
+              href={links.matrix}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-medium text-brand underline-offset-4 hover:underline"
@@ -117,7 +117,7 @@ export function Faq() {
           <p className="text-[15px] text-muted-foreground lg:hidden">
             {t("faq.more")}{" "}
             <a
-              href={links.discord}
+              href={links.matrix}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center gap-1 font-medium text-brand"
